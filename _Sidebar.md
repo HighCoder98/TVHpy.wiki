@@ -1,3 +1,3 @@
-- 1. Models
-- 1.1 DVR Entry Model
-- 1.2 EPG Model
+1. Models
+    * [DVR Entry Model](https://github.com/HighCoder98/TVHpy/wiki/DVR-Entry-Model)
+    * [EPG Model](https://github.com/HighCoder98/TVHpy/wiki/EPG-Model)
