@@ -19,8 +19,8 @@
 | description | descriptions in different languages | dictionary
 | disp_description | standard description | string
 | pri | I think this should be the priority | integer
-| retention | |
-| container | |
+| retention | | integer
+| container | | integer
 | config_name | the id of the recording config | string
 | owner | the username of the owner | string
 | creator | the username of the creator | string
@@ -29,7 +29,7 @@
 | errors | | integer
 | data_errors | | integer
 | dvb_eid | | integer
-| noresched | boolean
+| noresched | | boolean
 | autorec | | string
 | timerec | | string
 | content_type | | integer
