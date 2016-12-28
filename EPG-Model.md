@@ -2,7 +2,7 @@
 ### All values are self-explaining
 
 | Name          | Meaning           | Data type |
-| ------------- |-----------------|--|
+| ------------- |-----------------|---------|
 | eventId       | ID for the event | integer
 | episodeId     | ID for the episode | integer
 | channelName   | Name of the channel | string
