@@ -9,9 +9,9 @@
 | stop_extra | I think that should be the extra time configured for recordings, but this was empty every time
 | stop_real | UNIX timestamp for the real stop time (stop time + extra stop time configured for recordings)
 | duration | the duration in seconds
-| channel | the channel id
-| channel_icon | the channel icon
-| channelname | the name of the channel
+| channel | channel id
+| channel_icon | url for channel icon
+| channelname | name of the channel
 | title | titles in different languages
 | disp_title | standard title
 | subtitle | subtitles in different languages
