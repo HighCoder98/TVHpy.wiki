@@ -1,6 +1,6 @@
 This project is using different models:
 
-# Model for DVR entries
+# DVR Entry Model
 ```
 uuid
 start
