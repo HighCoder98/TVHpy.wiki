@@ -1,5 +1,3 @@
-This project is using different models:
-
 # DVR Entry Model
 | Name          | Meaning           |
 | -------- |-----------|
